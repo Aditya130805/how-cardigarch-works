@@ -48,7 +48,7 @@ Two details mattered:
 
 ### 3. Bots that play well enough to be fun
 
-All three difficulty levels share one function that scores a position. They differ only in how far ahead they look:
+Medium and Hard share one function that scores a position. They differ in how far ahead they look:
 
 | Level | How it picks a move |
 |---|---|
